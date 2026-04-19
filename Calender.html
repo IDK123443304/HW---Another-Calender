@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="Mycalander"></div>
+    <script>
+        function showDay() {
+            var date = new Date();
+            var day = date.getDay();
+            var days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+            var calander = "Date: " + date.getDate() + "/" + (date.getMonth() + 1) + "/" + date.getFullYear() + " Day: " + days[day];
+            document.getElementById("Mycalander").innerText = calander;
+        }
+
+        showDay();
+    </script>
+</body>
+</html>
